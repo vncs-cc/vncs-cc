@@ -1,16 +1,19 @@
-## Hi there 👋
+# Vinicius Duarte
 
-<!--
-**vncs-cc/vncs-cc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Universidade de Fortaleza (UNIFOR).
 
-Here are some ideas to get you started:
+Aspiring software developer, focused on back-end and cybersecurity, with interest in other areas of computing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently working with:**
+- Java
+- JavaScript
+- Python
+- Object-Oriented Programming
+- Databases / SQL
+- Git and GitHub
+
+**Languages:** Portuguese (native) • English (C1)
+
+**Open to:** internship opportunities in computing, where I can apply what I'm learning and keep growing.
+
+**LinkedIn:** https://www.linkedin.com/in/viniciusduartep/
