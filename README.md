@@ -4,7 +4,7 @@ Estudante de Ciência da Computação na Universidade de Fortaleza (UNIFOR), atu
 
 Desenvolvedor em formação, com foco em back-end e cibersegurança, e interesse em outras áreas da computação.
 
-**Trabalhando atualmente com:**
+**Estudando atualmente com:**
 - Java
 - JavaScript
 - Python
