@@ -1,19 +1,19 @@
 # Vinicius Duarte
 
-Computer Science student at Universidade de Fortaleza (UNIFOR).
+Estudante de Ciência da Computação na Universidade de Fortaleza (UNIFOR).
 
-Aspiring software developer, focused on back-end and cybersecurity, with interest in other areas of computing.
+Desenvolvedor em formação, com foco em back-end e cibersegurança, e interesse em outras áreas da computação.
 
-**Currently working with:**
+**Trabalhando atualmente com:**
 - Java
 - JavaScript
 - Python
-- Object-Oriented Programming
-- Databases / SQL
-- Git and GitHub
+- Programação Orientada a Objetos
+- Banco de Dados / SQL
+- Git e GitHub
 
-**Languages:** Portuguese (native) • English (C1)
+**Idiomas:** Português (nativo) • Inglês (C1)
 
-**Open to:** internship opportunities in computing, where I can apply what I'm learning and keep growing.
+**Aberto a:** oportunidades de estágio em computação, para aplicar o que estou aprendendo e continuar evoluindo.
 
 **LinkedIn:** https://www.linkedin.com/in/viniciusduartep/
