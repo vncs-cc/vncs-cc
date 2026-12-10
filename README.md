@@ -1,6 +1,6 @@
 # Vinicius Duarte
 
-Estudante de Ciência da Computação na Universidade de Fortaleza (UNIFOR).
+Estudante de Ciência da Computação na Universidade de Fortaleza (UNIFOR), atualmente no 3º semestre.
 
 Desenvolvedor em formação, com foco em back-end e cibersegurança, e interesse em outras áreas da computação.
 
